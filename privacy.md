@@ -5,15 +5,15 @@ permalink: /privacy/
 
 # Wizzy Privacy Policy
 
-**Effective date:** 7 November 2026
+**Effective date:** 30 November 2026
 
 Wizzy is an iPhone app that tells you about the landmarks you walk past. This policy explains what information Wizzy uses, why, where it is kept, and the choices you have.
 
 ## The short version
 
-- Your location stays on your phone. Wizzy never uploads your coordinates; when you have an account, it only saves *which landmark* you visited.
+- Your location stays on your phone. Wizzy never uploads your coordinates; when you have an account, it only saves *which landmarks* you visited and which walks you took.
 - You can use the map, stories and walks without an account.
-- If you create an account (with your email, Sign in with Apple or Sign in with Google), we store your email, the name you choose, your interests, the landmarks you visited, your badges (the city stamps in your passport) and your groups. That data is stored in Stockholm, Sweden.
+- If you create an account (with your email, Sign in with Apple or Sign in with Google), we store your email, the name you choose, your interests, the landmarks you visited, your walk journal, your badges (the city stamps in your passport) and your groups. That data is stored in Stockholm, Sweden.
 - No ads, no tracking, no analytics, and we never sell your data.
 - You can delete your account and its data at any time from inside the app.
 
@@ -40,6 +40,7 @@ When you sign up and use Wizzy while signed in, we store the following on our se
 | If you use Sign in with Google: your email address, your name and profile picture link as provided by Google, and a Google account identifier. | To create your account and sign you in. |
 | Display name and interests | To personalise walks and to show your name to people in your groups. |
 | Landmarks you visited (which landmark, when, and whether you were pinged or marked it yourself) | To keep your progress and badges across devices. |
+| Your walk journal: the walks you set out on (city, title, the stops on the route, which stops you reached, and when the walk started and ended), and the names you give your walks | To keep your journal and your walk names when you reinstall Wizzy or move to a new phone. |
 | Badges you earned (shown as city stamps in your passport) | To show your progress in your passport. |
 | Groups you create or join (group name, city, invite code, members, and an optional iCloud Shared Album link) | To let you plan walks with friends. |
 
@@ -47,7 +48,7 @@ The legal basis for this is that it is necessary to provide the service you aske
 
 ### What other people can see
 
-If you join a group, the other members of that group can see your display name, your interests and which landmarks you have visited. Nobody outside your groups can see this information. Group members never see your email address or your location.
+If you join a group, the other members of that group can see your display name, your interests and which landmarks you have visited. Nobody outside your groups can see this information. Group members never see your email address, your location, your walk journal or the names you give your walks.
 
 ### Stored only on your phone
 
@@ -55,7 +56,8 @@ Some information never leaves your device and is not sent to us:
 
 - **Your location.** Wizzy uses your location to show nearby landmarks, plan walks from where you are, and notify you when you pass a landmark. Wizzy only uses your location in the background during a walk you start yourself: with "Always" location allowed, iOS can then wake Wizzy to send those notifications while your phone is locked. When the walk ends (when you tap Stop, reach the last stop of a planned route, or after 8 hours at most), Wizzy stops using your location in the background. Your coordinates are processed on your phone only. You control this through the iOS location permission and can change it at any time in Settings.
 - **Your profile photo**, if you add one.
-- **Your walk journal**, planned walks and app settings.
+- **Your walk journal**, if you don't have an account. With an account, it is saved to your account as described above.
+- **The walk you are planning or on right now**, and your app settings.
 
 ### Photos
 
@@ -83,7 +85,7 @@ We may disclose information if required by law.
 ## How long we keep it
 
 - **Account data** is kept until you delete your account.
-- **When you delete your account** in the app (Profile → Settings & privacy → Delete account), your account, profile, visits and badges are deleted from our database straight away, and you are removed from your groups. Groups you created pass to another member, or are deleted if you were the only member. If you signed in with Apple, we also ask Apple to disconnect Wizzy from your Apple ID. Copies may remain in our hosting provider's encrypted backups for a short period until those backups are overwritten.
+- **When you delete your account** in the app (Profile → Settings & privacy → Delete account), your account, profile, visits, walk journal, walk names and badges are deleted from our database straight away, and you are removed from your groups. Groups you created pass to another member, or are deleted if you were the only member. If you signed in with Apple, we also ask Apple to disconnect Wizzy from your Apple ID. Copies may remain in our hosting provider's encrypted backups for a short period until those backups are overwritten.
 - **Technical logs** are kept for a limited period by our hosting provider and then deleted.
 - **Data on your phone** is removed when you delete the app.
 
